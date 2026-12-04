@@ -1,0 +1,106 @@
+
+/* EvaKim newsroom visual system — 2026-12-04. Shared by landing, archive and article pages. */
+:root{--news-ink:#142237;--news-muted:#536174;--news-line:#d9dfe6;--news-paper:#fff;--news-accent:#b51e2b;--news-navy:#18283e}
+html body{background:var(--news-paper);color:var(--news-ink)}
+html body a{color:inherit;text-underline-offset:3px}
+html body a:focus-visible,html body button:focus-visible{outline:3px solid #2463a7;outline-offset:3px}
+html body header{background:var(--news-navy);color:#fff;border-bottom:3px solid var(--news-accent)}
+html body header a,html body footer a{color:inherit}
+html body header>.wrap.nav,html body header>.site-nav,html body header>nav{max-width:1240px;min-height:68px;padding:12px 24px;border-bottom:0}
+html body .brand img,html body .brand-logo img,html body .site-nav img{max-width:200px;height:auto}
+html body .langs a,html body .languages a,html body .lang{border:1px solid #708096;border-radius:3px;color:#fff;background:transparent;padding:8px 12px}
+html body .langs a[aria-current=page],html body .languages a[aria-current=page]{background:#fff;color:var(--news-navy);border-color:#fff}
+html body footer{background:var(--news-navy);color:#e2e7ef;border-top:3px solid var(--news-accent);padding-block:24px}
+html body .reading{max-width:850px;padding:28px 24px 64px}
+html body .reading.collection{max-width:1240px}
+html body .reading h1{font-size:clamp(1.9rem,4vw,3rem);line-height:1.3;letter-spacing:-.04em;margin:15px 0 22px;color:var(--news-ink)}
+html body .reading h2{line-height:1.45}
+html body .reading article>h2,html body .reading article>section>h2{border-left:3px solid var(--news-accent);padding-left:12px;margin-top:36px}
+html body .reading p,html body .reading li{line-height:1.85}
+html body .reading .intro,html body .reading .meta,html body .reading .crumbs{color:var(--news-muted)}
+html body .reading figure{margin:24px 0}
+html body .reading figure img{display:block;width:100%;height:auto}
+html body .reading figcaption{font-size:.86rem;color:var(--news-muted);padding-top:7px}
+html body .reading .eyebrow,html body .kicker{color:var(--news-accent);letter-spacing:.07em;font-size:.75rem;font-weight:800}
+html body .reading .summary,html body .reading .toc,html body .reading .related{background:#f4f6f8;border:1px solid var(--news-line);border-radius:0}
+html body .reading .watch{background:var(--news-navy);color:#fff;border:0;border-radius:0}
+html body .reading .watch a{color:#fff}
+html body .reading .watch .button{background:#fff;color:var(--news-navy)}
+html body .story-grid{gap:24px;grid-template-columns:repeat(3,minmax(0,1fr))}
+html body .story-card{padding:0 0 18px;background:#fff;border:0;border-bottom:1px solid var(--news-line);border-radius:0;box-shadow:none;min-width:0}
+html body .story-card img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#eef1f5;border-radius:0!important;margin-bottom:12px}
+html body .story-card h2{margin:8px 0;font-size:1.22rem;line-height:1.45;letter-spacing:-.02em}
+html body .story-card a{text-decoration:none}
+html body .story-card a:hover{text-decoration:underline}
+html body .story-card p{color:var(--news-muted);font-size:.92rem;line-height:1.65}
+html body .wrap{max-width:1240px}
+html body .section{padding:32px 0}
+html body .hero{background:#f3f5f8;color:var(--news-ink);padding:32px 0}
+html body .hero::before{display:none}
+html body .hero h1{font-size:clamp(2rem,4vw,3.2rem);line-height:1.28;margin:12px 0;letter-spacing:-.045em}
+html body .hero .eyebrow{color:var(--news-accent)}
+html body .hero p,html body .hero .lead,html body .muted{color:var(--news-muted)}
+html body a.cta,html body .btn.primary{background:var(--news-navy);color:#fff;border-radius:3px;padding:12px 18px}
+html body .tile,html body .card{border:0;border-bottom:1px solid var(--news-line);border-radius:0;box-shadow:none;padding:18px 0;transform:none}
+html body .tile::before,html body .card::before{display:none}
+html body .tile:hover,html body .card:hover{transform:none;box-shadow:none}
+html body .end{background:#edf1f5}
+html body .newsroom-shell{max-width:1240px;margin:0 auto;padding:0 24px}
+html body .newsroom-desk{margin:0 0 34px;padding:24px 0 20px}
+html body .newsroom-nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;padding:13px 0;border-bottom:1px solid var(--news-line);margin-bottom:22px;font-weight:750;font-size:.93rem}
+html body .newsroom-nav a{text-decoration:none}
+html body .newsroom-nav a:hover{color:var(--news-accent);text-decoration:underline}
+html body .newsroom-motto{color:var(--news-muted);font-size:.84rem;line-height:1.5;margin-left:auto}
+html body .newsroom-label{font-weight:800;letter-spacing:.12em;color:var(--news-accent);font-size:.75rem;margin:0 0 10px}
+html body .newsroom-headline-grid{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:24px;border-bottom:1px solid var(--news-line);padding-bottom:24px}
+html body .newsroom-lead,.newsroom-side{min-width:0}
+html body .newsroom-desk .story-card{margin:0;min-width:0}
+html body .newsroom-lead .story-card h2{font-size:clamp(1.4rem,2.4vw,2.2rem)}
+html body .newsroom-lead .story-card img{max-height:340px}
+html body .newsroom-side .story-card{padding-bottom:12px;margin-bottom:12px}
+html body .newsroom-side .story-card img{float:left;width:112px;margin:0 14px 8px 0;aspect-ratio:4/3}
+html body .newsroom-side .story-card::after{content:"";display:block;clear:both}
+html body .newsroom-side .story-card h2{font-size:1.08rem}
+html body .newsroom-side .story-card p{margin:6px 0}
+html body .newsroom-sections{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:24px}
+html body .newsroom-section{margin:0;min-width:0}
+html body .newsroom-section-title{display:flex;align-items:baseline;justify-content:space-between;gap:10px;border-top:3px solid var(--news-navy);padding:12px 0 8px}
+html body .newsroom-section-title h2{font-size:1.25rem;margin:0;color:var(--news-ink)}
+html body .newsroom-section-title a{font-size:.8rem;color:var(--news-muted)}
+html body .newsroom-list .story-card{padding:12px 0;min-height:74px}
+html body .newsroom-list .story-card img{float:left;width:100px;aspect-ratio:4/3;margin:0 14px 8px 0}
+html body .newsroom-list .story-card::after{content:"";display:block;clear:both}
+html body .newsroom-list .story-card h2{font-size:1.02rem;line-height:1.5;margin:4px 0}
+html body .newsroom-list .story-card p{margin:3px 0}
+html body .newsroom-noonjam{display:flex;align-items:center;gap:20px;padding:18px 0;border-block:1px solid var(--news-line);margin-top:26px}
+html body .newsroom-noonjam img{width:115px;height:auto}
+html body .newsroom-noonjam a{font-weight:750;text-decoration:none}
+html body .newsroom-noonjam p{font-size:.9rem;color:var(--news-muted);margin:4px 0}
+html body.newsroom-root main{max-width:1240px;padding:0 24px 50px}
+html body.newsroom-root .hero{max-width:none;padding:24px 20px;grid-template-columns:minmax(0,1.6fr) minmax(0,.65fr);gap:24px;border-top:1px solid var(--news-line);margin:0 0 30px}
+html body.newsroom-root .hero-art{min-height:0;height:230px;max-height:230px;transform:none;border-radius:0;box-shadow:none}
+html body.newsroom-root .hero-art img{width:100%;height:100%;object-fit:cover;object-position:center 28%}
+html body.newsroom-root .hero-art::before,html body.newsroom-root .hero-art::after{display:none}
+html body.newsroom-root .outline{color:var(--news-ink);border-color:var(--news-line);border-radius:3px}
+html body.newsroom-root main>section{margin-bottom:30px}
+html body.newsroom-root .feature{padding:24px 0;border:0;border-top:1px solid var(--news-line);background:#fff;border-radius:0}
+html body.newsroom-root .cta{background:var(--news-navy);border-radius:0;padding:24px}
+html body.newsroom-root .cta p{color:#e2e7ef}
+html body.newsroom-root .cta .primary{background:#fff;color:var(--news-navy)}
+html body.newsroom-root .eva-about{border-radius:0;box-shadow:none}
+@media(max-width:760px){
+html body .newsroom-shell,html body.newsroom-root main{padding-inline:16px}
+html body .newsroom-headline-grid,html body .newsroom-sections,html body .story-grid{grid-template-columns:1fr;gap:16px}
+html body .newsroom-nav{gap:10px 15px;font-size:.87rem}
+html body .newsroom-motto{width:100%;margin-left:0}
+html body .newsroom-desk{padding-top:12px}
+html body .newsroom-lead .story-card img{max-height:none}
+html body .newsroom-side .story-card img,html body .newsroom-list .story-card img{width:90px}
+html body .reading{padding:20px 16px 48px}
+html body header>.wrap.nav,html body header>.site-nav,html body header>nav{padding:12px 16px}
+html body.newsroom-root .hero{grid-template-columns:1fr;padding:20px 16px}
+html body.newsroom-root .hero-art{height:220px}
+html body .newsroom-noonjam{gap:12px}
+html body .newsroom-noonjam img{width:82px}
+}
+@media(prefers-reduced-motion:reduce){html body *{scroll-behavior:auto!important;transition:none!important}}
