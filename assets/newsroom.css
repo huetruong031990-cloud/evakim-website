@@ -104,3 +104,36 @@ html body .newsroom-noonjam{gap:12px}
 html body .newsroom-noonjam img{width:82px}
 }
 @media(prefers-reduced-motion:reduce){html body *{scroll-behavior:auto!important;transition:none!important}}
+
+/* Photo-led newsroom v2: compact newspaper grid and transparent archive photo credits. */
+html body .newsroom-v2 .newsroom-headline-grid{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(0,.72fr);gap:20px;align-items:start}
+html body .newsroom-v2 .newsroom-lead{padding-right:8px}
+html body .newsroom-v2 .newsroom-lead .story-card{border-bottom:0}
+html body .newsroom-v2 .newsroom-lead .story-card h2{font-size:clamp(1.45rem,2.5vw,2.15rem);font-weight:800}
+html body .newsroom-v2 .news-photo{margin:0 0 10px;position:relative;min-width:0}
+html body .newsroom-v2 .news-photo[hidden]{display:none!important}
+html body .newsroom-v2 .news-photo img{width:100%;height:auto;display:block;object-fit:cover;aspect-ratio:16/9;margin:0;float:none}
+html body .newsroom-v2 .news-photo figcaption{font-size:.62rem;color:#566477;line-height:1.4;padding-top:4px;overflow-wrap:anywhere}
+html body .newsroom-v2 .news-photo figcaption a{font-size:inherit;font-weight:400;text-decoration:underline}
+html body .newsroom-v2 .newsroom-lead .news-photo img{aspect-ratio:4/3;max-height:345px}
+html body .newsroom-v2 .newsroom-side .story-card{padding:0 0 12px;margin:0 0 12px}
+html body .newsroom-v2 .newsroom-side .news-photo,html body .newsroom-v2 .newsroom-list .news-photo{float:left;width:42%;margin:0 12px 6px 0}
+html body .newsroom-v2 .newsroom-side .news-photo img,html body .newsroom-v2 .newsroom-list .news-photo img{aspect-ratio:4/3}
+html body .newsroom-v2 .newsroom-side .story-card h2{font-size:1rem;line-height:1.4}
+html body .newsroom-v2 .newsroom-side .story-card p{font-size:.8rem;line-height:1.5}
+html body .newsroom-v2 .newsroom-picks{border-left:1px solid var(--news-line);padding-left:18px;min-width:0}
+html body .newsroom-v2 .newsroom-picks .story-card{padding:12px 0}
+html body .newsroom-v2 .newsroom-picks .story-card h2,html body .newsroom-v2 .newsroom-picks .story-card h3{font-size:.92rem;line-height:1.5;margin:6px 0}
+html body .newsroom-v2 .newsroom-brand{background:var(--news-navy);color:#fff;padding:16px;margin-top:16px}
+html body .newsroom-v2 .newsroom-brand img{display:block;max-width:110px;height:auto;margin:auto}
+html body .newsroom-v2 .newsroom-brand p{font-size:.82rem;color:#fff}
+html body .newsroom-v2 .newsroom-brand a{font-size:.85rem;color:#fff}
+html body .newsroom-v2 .newsroom-noonjam-v2{margin:24px 0 0}
+html body .newsroom-v2 .newsroom-brand-stories{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+html body .newsroom-v2 .newsroom-brand-stories .news-photo img{object-fit:contain;max-height:170px;background:#f2f4f7}
+html body .newsroom-v2 .newsroom-brand-stories h2{font-size:1.05rem}
+html body .newsroom-v2 .newsroom-nav{padding-top:0;gap:10px 18px}
+html body .newsroom-v2 .newsroom-nav a:first-child{color:var(--news-accent)}
+html body .newsroom-v2 .newsroom-section-title{border-top:2px solid var(--news-navy)}
+@media(max-width:1000px){html body .newsroom-v2 .newsroom-headline-grid{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}html body .newsroom-v2 .newsroom-picks{grid-column:1/-1;border-left:0;padding-left:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}html body .newsroom-v2 .newsroom-picks .newsroom-section-title{grid-column:1/-1}html body .newsroom-v2 .newsroom-brand{grid-column:1/-1}}
+@media(max-width:680px){html body .newsroom-v2 .newsroom-headline-grid,html body .newsroom-v2 .newsroom-brand-stories{grid-template-columns:1fr}html body .newsroom-v2 .newsroom-picks{display:block}html body .newsroom-v2 .newsroom-lead{padding-right:0}html body .newsroom-v2 .newsroom-lead .news-photo img{aspect-ratio:16/9;max-height:none}html body .newsroom-v2 .newsroom-side .news-photo,html body .newsroom-v2 .newsroom-list .news-photo{width:36%}}
