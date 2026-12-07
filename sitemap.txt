@@ -70,3 +70,6 @@ https://evakim-website.pages.dev/columns/vietnam-cpi-household-budget-2026/
 https://evakim-website.pages.dev/en/columns/
 https://evakim-website.pages.dev/en/columns/vietnam-cpi-household-budget-2026/
 https://evakim-website.pages.dev/vi/columns/vietnam-cpi-household-budget-2026/
+https://evakim-website.pages.dev/blog/day-of-pho-hcmc-2026/
+https://evakim-website.pages.dev/en/blog/day-of-pho-hcmc-2026/
+https://evakim-website.pages.dev/vi/blog/day-of-pho-hcmc-2026/
