@@ -79,3 +79,6 @@ https://evakim-website.pages.dev/vi/columns/vietnam-pho-north-vs-south-2026/
 https://evakim-website.pages.dev/columns/germany-pfand-25-cent-noonjam/
 https://evakim-website.pages.dev/en/columns/germany-pfand-25-cent-noonjam/
 https://evakim-website.pages.dev/vi/columns/germany-pfand-25-cent-noonjam/
+https://evakim-website.pages.dev/columns/japan-self-checkout-noonjam/
+https://evakim-website.pages.dev/en/columns/japan-self-checkout-noonjam/
+https://evakim-website.pages.dev/vi/columns/japan-self-checkout-noonjam/
