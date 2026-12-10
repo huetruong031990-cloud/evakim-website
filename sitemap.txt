@@ -82,3 +82,6 @@ https://evakim-website.pages.dev/vi/columns/germany-pfand-25-cent-noonjam/
 https://evakim-website.pages.dev/columns/japan-self-checkout-noonjam/
 https://evakim-website.pages.dev/en/columns/japan-self-checkout-noonjam/
 https://evakim-website.pages.dev/vi/columns/japan-self-checkout-noonjam/
+https://evakim-website.pages.dev/columns/vietnam-diet-milktea-noonjam/
+https://evakim-website.pages.dev/en/columns/vietnam-diet-milktea-noonjam/
+https://evakim-website.pages.dev/vi/columns/vietnam-diet-milktea-noonjam/
