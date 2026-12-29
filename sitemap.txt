@@ -94,3 +94,6 @@ https://evakim-website.pages.dev/vi/columns/japan-drink-bar-five-liter-cola-noon
 https://evakim-website.pages.dev/columns/vietnam-eleven-kilograms-savings-noonjam/
 https://evakim-website.pages.dev/en/columns/vietnam-eleven-kilograms-savings-noonjam/
 https://evakim-website.pages.dev/vi/columns/vietnam-eleven-kilograms-savings-noonjam/
+https://evakim-website.pages.dev/columns/vietnam-airport-baggage-fees-noonjam/
+https://evakim-website.pages.dev/en/columns/vietnam-airport-baggage-fees-noonjam/
+https://evakim-website.pages.dev/vi/columns/vietnam-airport-baggage-fees-noonjam/
